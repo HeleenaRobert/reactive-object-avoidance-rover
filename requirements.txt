@@ -1,0 +1,4 @@
+# Arduino IDE libraries required for this project
+
+AFMotor      # For Adafruit Motor Shield control
+Servo        # For servo motor control (used in v2)
